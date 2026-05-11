@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <!-- assets folder:https://drive.google.com/drive/folders/1MO5m_8aG2Rkl0V5LbGNQW4LONlLu60mo?usp=sharing -->
+</head>
+<body class="Inter">
+    <nav class="sticky top-0 z-50" id="navbar">
+        <div class="Navbar_devider">
+            <div class="Left_navbarpart">
+                <div class="flex flex-row items-center">
+                    <img src="assets\logo.png">
+                    <div class="flex flex-col ml-3 mb-2">
+                        <p class="text-md text-yellow-500"><b> Cavin Amadeus</b></p>
+                        <p class="text-xs text-gray-500">My Profile</p>
+                    </div>
+                </div>
+            </div>
+            <div class="Right_navbarpart mr-5 items-center flex justify-center">
+                <ul class="flex flex-row items-center gap-12 mt-3">
+                    <li class="max-md:hidden"><a href="index.html" class="text-yellow-500 border-b pb-1 border-yellow-500 transition-colors items-center duration-500"><span class="text-2xl">&#8962;</span> HOME</a></li>
+                    <li class="max-md:hidden"><a href="MyHobbies.html" class="text-gray-500 hover:text-yellow-500 items-center duration-500"> <span class="text-2xl">♠</span> MY HOBBIES</a></li>
+                    <li class="max-md:hidden"><a href="Gallery.html" class="text-gray-500 hover:text-yellow-500 items-center duration-500"><span class="text-2xl">🖻</span> GALLERY</a></li>
+                    <li class="md:hidden"><button class="text-white text-[2rem] " id="Hamburger">☰</button></li>
+                </ul>
+
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden absolute top-0 right-0 bg-[#18181b] text-left py-4 px-6 h-screen border-l border-stone-800">
+                <ul class="flex flex-col items-right gap-4">
+                    <li><button class="text-white text-[2rem] text-gray-500 hover:text-yellow-500" onclick="closeMobileMenu()" id="closeMenu">&#10799;</button></li>
+                    <li><a href="index.html" class="text-left text-yellow-500 hover:text-yellow-500 border-b pb-1 border-yellow-500 transition-colors items-right duration-500"><span class="text-2xl">&#8962;</span> HOME</a></li>
+                    <li><a href="MyHobbies.html" class="text-left text-gray-500 hover:text-yellow-500 items-right duration-500"><span class="text-2xl">♠</span> MY HOBBIES</a></li>
+                    <li><a href="Gallery.html" class="text-left text-gray-500 items-right hover:text-yellow-500 duration-500"><span class="text-2xl">🖻</span> GALLERY</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="hero_section bg-gradient-to-br from-[#000000] to-[#18181B] h-screen w-full items-center flex px-20 overflow-hidden max-md:flex-col max-md:pl-10 max-md:gap-10 max-md:h-auto">
+        <div class="flex flex-col pl-20  max-md:text-center max-md:pl-0 max-md:items-center gap-4 max-md:pt-[4rem]">
+            <p class="w-fit text-md text-yellow-200 border border-yellow-700 px-8 py-2"><span class="text-yellow-700"> &#10094; &#10095; </span>UC INFORMATICS STUDENT</p>
+            <p class="text-white text-[5rem] abhayalibre">Cavin Amadeus</p>
+            <!-- <p class="text-yellow-600 text-[1.5rem]">IMT | TECH ENTHUSIAST | FUTURE INOVATOR</p> -->
+            <p class="text-yellow-600 text-[1.5rem] hero-subtitle">I AM A <span id="typing-text"></span></p>
+            <p class="text-yellow-100 text-[1.25rem] pt-4">Passionate about learning to make scalable systems</p>
+            <p class="text-yellow-100 text-[1.25rem]">and impactful digital solutions. Striving to improve</p>
+            <p class="text-yellow-100 text-[1.25rem]">and learn with excellence.</p>
+            <div class="pt-6 flex flex-row">
+                <button onclick="scrollToProjects()" class=" bg-gradient-to-r from-[#E17100] to-[#FE9A00] hover:from-[#EBD800] hover:to-[#FFAC2B] duration-500 text-black px-10 py-3 rounded-xs mr-4 transition-all ">VIEW PROJECTS &#10148;</button>
+                <button onclick="scrollToContact()" class=" bg-transparent border border-[#E17100] text-yellow-500 px-10 py-3 rounded-xs hover:bg-yellow-700 hover:text-white transition-colors duration-500">CONTACT ME</button>
+            </div>
+        </div>
+        <div><img src="assets\Hero.png" alt="My Picture" class="w-[43rem] h-auto object-cover pl-30 pt-10 max-md:w-[30rem]"></div>
+    </div>
+    <div class="aboutme text-center inter py-5 pb-20">
+        <h2 class="text-[#FFFBEB] text-[5rem] px-4 pt-16 mb-2 abhayalibre">About Me</h2>
+        <p class="text-[#FEF3C6] text-[1.5rem] px-4 mb-10">Computer Science student with a passion for technology and sports</p>
+        <pre class=" text-stone-500 whitespace-pre-wrap text-[1.25rem]  mx-16 font-['inter'] ]">I'm currently pursuing my Bachelor's degree in Computer Science at <span class="text-orange-300">Ciputra University</span>, where I'm building a strong foundation in software development, data structures, algorithms, and system design. My academic journey has been enriched by hands-on projects that bridge theoretical knowledge with practical applications.
+
+        Looking ahead, I aspire to become a full-stack developer and eventually a tech innovator who builds scalable, impactful systems. I'm particularly interested in AI, AR application in society, and creating user centered applications. My goal is to learn as much by contributing in studies an programs such as apple developer academy and contribute to projects that push technological boundaries while maintaining the same dedication and excellence I apply to my athletic pursuits.
+
+        What drives me in Computer Science is the power to create solutions that make a real impact. I'm fascinated by how technology can solve complex problems and improve people's lives. Beyond coding, I bring an athlete's mindset to my work discipline from weightlifting, strategic thinking from badminton, and precision from billiards all translate into how I approach software development and problem solving.
+        </pre>
+    </div>
+    <div class="skillsandExpertise abhayalibre pb-40 text-center">
+        <h2 class="text-[#FFFBEB] text-[3rem] px-4 pt-16 mb-4">Skills & Expertise</h2>
+        <p class="text-[#FEF3C6] text-[1rem] pt-4px-4">Technical and soft skills developed through education and practice</p>
+        <div class="cards_container flex flex-row pt-10 px-4 text-center justify-center gap-10 max-md:flex-col max-md:items-center">
+            <div class="cards borderthin w-[30%] max-md:w-[80%]">
+                <div class="m-10 text-left flex flex-col gap-4">
+                    <img class="text-[#FFB900] borderthin w-fit px-3 py-3 text-[2rem]" src="assets\Icons\Coding.png">
+                    <p class="text-[#FFFBEB] text-[2rem]">Technical Skills</p>
+                    <p class="text-[#FFB900]">Programming Language</p>
+                    <p class="text-[#FFFBEB]">Java,Python,C++,SQL</p>
+                    <p class="text-[#FFB900]">Web Development</p>
+                    <p class="text-[#FFFBEB]">HTML, CSS, Figma</p>
+                    <p class="text-[#FFB900]">Core Concepts</p>
+                    <p class="text-[#FFFBEB]">OOP,Data Structures, Algorithms, Database</p>
+                </div>
+            </div>
+            <div class="cards borderthin w-[30%] max-md:w-[80%]">
+                <div class="m-10 text-left flex flex-col gap-4">
+                    <img class="text-[#FFB900] borderthin w-fit px-3 py-3 text-[2rem]" src="assets\Icons\Structure.png">
+                    <p class="text-[#FFFBEB] text-[2rem]">Analytical Skills</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>Problem Solving and algorithm skills</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>Critical thinking and analysis</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>Mathematical logic</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>System Design and Architecture</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>Data Analysis and Optimization</p> 
+
+                </div>
+            </div>
+            <div class="cards borderthin w-[30%] max-md:w-[80%]">
+                <div class="m-10 text-left flex flex-col gap-4">
+                    <img class="text-[#FFB900] borderthin w-fit px-3 py-3 text-[2rem]" src="assets\Icons\Laptop.png">
+                    <p class="text-[#FFFBEB] text-[2rem]">Soft Skills</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>Team Leadership & collaboration</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>Clear Communication</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>Initiative and Self Motivation</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>Time Management</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>Adaptability & fast Learning</p>
+                    <p class="text-[#FFFBEB]"> <span class="text-orange-500 pr-2">&#10095;   </span>Multilingual</p> 
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="FeaturedProjectsContainer abhayalibre text-center py-5 pb-20" id="Projects-section">
+        <h2 class="text-[#FFFBEB] text-[3rem] px-4 pt-16 mb-4">Featured Projects</h2>
+        <p class="text-[#FEF3C6] text-[1rem] pt-4px-4">Showcasing my technical skills through real-world applications</p>
+        <div class="ProjectContainer text-center max-md:flex-col max-md:items-center max-md:flex ">
+            <div class="projectcards p-10">
+                <h2 class="abhayalibre text-[#FFFBEB] text-[1.5rem]">The Truthfall Protocoll - Game</h2>
+                <img src="assets\TFP.png" alt="Project 1" class="w-[20rem] h-auto object-cover justify-center mx-auto my-2 pb-3">
+                <hr class="w-4/5 mx-auto opacity-50 border-[#FFB900]">
+                <p class="pt-3 text-stone-300">A comprehensive Java based game system applying programming foundations and tackling SDG related problems </p>
+            </div>
+            <div class="projectcards p-10">
+                <h2 class="abhayalibre text-[#FFFBEB] text-[1.5rem]">EquiLife - UX design prototype</h2>
+                <img src="assets\EquiLifeLogo.png" alt="Project 2" class="w-[20rem] h-auto object-cover justify-center mx-auto my-2 pb-3">
+                <hr class="w-4/5 mx-auto opacity-50 border-[#FFB900]">
+                <p class="pt-3 text-stone-300">Participated in the making of EquiLife: An application design applying ux concepts to create solutions for a  healthy and balanced lifestyle </p>
+            </div>
+            <div class="projectcards p-10">
+                <h2 class="abhayalibre text-[#FFFBEB] text-[1.25rem]">UCIC/ Cage  - Web design and maintenance</h2>
+                <img src="assets\UCICWeb.png" alt="Project 3" class="w-[20rem] h-auto object-cover justify-center mx-auto my-2 pb-3">
+                <hr class="w-4/5 mx-auto opacity-50 border-[#FFB900]">
+                <p class="pt-3 text-stone-300">IT and maintenance team for CAGE and UCIC, updating website contents, creating and designing the UCIC website</p>
+            </div>
+            <div class="projectcards p-10">
+                <h2 class="abhayalibre text-[#FFFBEB] text-[1.5rem]">Grocify - Web design</h2>
+                <img src="assets\Grocify.png" alt="Project 4" class="w-[20rem] h-auto object-cover justify-center mx-auto my-2 pb-3">
+                <hr class="w-4/5 mx-auto opacity-50 border-[#FFB900]">
+                <p class="pt-3 text-stone-300">Created a grocery store web design applying HTML, CSS, and Tailwind balancing creativity and technical skills. </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="ExperienceContainer">
+        <h2 class="text-[#FFFBEB] text-[3rem] px-4 pt-16 mb-4">Experience</h2>
+        <p class="text-[#FEF3C6] text-[1.8rem] pt-4px-4">Academic and extracurricular involvement</p>
+        <div class="ExperienceFlex bg-none py-10 ">
+            <div class="ExperienceCard borderthin">
+                <div class="mr-5 max-md:mr-0"><img src="assets\Icons\Person.png" class="borderthin p-4 w-4rem h-4rem max-md:p-0" ></div>
+                
+                <div class="flex flex-col items-left w-full h-full gap-5 px-5">
+                    <div class="flex flex-row gap-10 items-center justify-space-between w-full h-fit ">
+                        <table class="text-left w-full h-fit">
+                            <tr><td class="abhayalibre text-white text-[1.5rem] max-md:text-[1.25rem]">Itasefest 2nd place</td></tr>
+                            <tr><td class="Inter text-[#FFB900] text-[1rem]">Team Leader | UXplolers</td></tr>
+                        </table>
+                        <div class="smallbar">2025</div>
+                    </div>
+                    <p class="text-stone-400 text-left text-[1rem] Inter">Representing university in the academic field. Developed strong time management, discipline, and teamwork skills implementing user centered design in practical application. Demonstrated leadership in meeting sessions and presentation.</p>
+                    <div class="flex flex-row gap-4">
+                        <div class="smallbar bg-black text-[#FFB900]">Leadership</div>
+                        <div class="smallbar bg-black text-[#FFB900]">Teamwork</div>
+                        <div class="smallbar bg-black text-[#FFB900]">Competition</div>
+                    </div>
+                </div>
+            </div>
+            
+
+            <div class="ExperienceCard borderthin">
+                <div class="mr-5 max-md:mr-0"><img src="assets\Icons\Person.png" class="borderthin p-4 w-4rem h-4rem max-md:p-0" ></div>
+                
+                <div class="flex flex-col items-left w-full h-full gap-5 px-5">
+                    <div class="flex flex-row gap-10 items-center justify-space-between w-full h-fit ">
+                        <table class="text-left w-full h-fit">
+                            <tr><td class="abhayalibre text-white text-[1.5rem] max-md:text-[1.25rem]">Pulse SU IMT member</td></tr>
+                            <tr><td class="Inter text-[#FFB900] text-[1rem]">Member | IT</td></tr>
+                        </table>
+                        <div class="smallbar max-md:text-[0.875rem]">2025 - PRESENT</div>
+                    </div>
+                    <p class="text-stone-400 text-left text-[1rem] Inter">Active member of the Computer Science student organization, contributing to events, website, and meetings. Collaborated with team members in the realization of the Student Union’s programs.</p>
+                    <div class="flex flex-row gap-4">
+                        <div class="smallbar bg-black text-[#FFB900] max-md:text-[0.75rem]">Time Management</div>
+                        <div class="smallbar bg-black text-[#FFB900] ">Discipline</div>
+                        <div class="smallbar bg-black text-[#FFB900] ">Teamwork</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ExperienceCard borderthin">
+                <div class="mr-5 max-md:mr-0"><img src="assets\Icons\Person.png" class="borderthin p-4 w-4rem h-4rem max-md:p-0" ></div>
+                
+                <div class="flex flex-col items-left w-full h-full gap-5 px-5">
+                    <div class="flex flex-row gap-10 items-center justify-space-between w-full h-fit ">
+                        <table class="text-left w-full h-fit">
+                            <tr><td class="abhayalibre text-white text-[1.5rem] max-md:text-[1.25rem]">UCIC IT member</td></tr>
+                            <tr><td class="Inter text-[#FFB900] text-[1rem]">Member | IT | International</td></tr>
+                        </table>
+                        <div class="smallbar max-md:text-[0.875rem]">2025 - PRESENT</div>
+                    </div>
+                    <p class="text-stone-400 text-left text-[1rem] Inter">Active member of the UCIC student organization, contributing in handling global chat hostings, multimedia team, webstie building and maintenance and participated as a member in UCIC community service. </p>
+                    <div class="flex flex-row gap-4">
+                        <div class="smallbar bg-black text-[#FFB900] max-md:text-[0.75rem] max-md:w-[15rem]">International Exposure</div>
+                        <div class="smallbar bg-black text-[#FFB900] max-md:text-[0.75rem] max-md:w-[15rem]">Community Service</div>
+                        <div class="smallbar bg-black text-[#FFB900]">Teamwork</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="BeyondCodingContainer pb-20" id="hobbies-section">
+        <h2 class="text-[#FFFBEB] text-[3rem] px-4 pt-4 mb-4">Beyond Coding</h2>
+        <p class="text-[#FEF3C6] text-[1rem] ">Balancing tech with athletics</p>
+        <div class="gallery-container py-10  flex max-md:flex-col items-center justify-center gap-10">
+            <!-- Item 1: Badminton -->
+            <a href="MyHobbies.html" class="gallery-item">
+                <img src="assets\Icons\Badminton.png" alt="Badminton" class="fit">
+                <div class="overlay">
+                    <span class="overlay-text">BADMINTON</span>
+                </div>
+            </a>
+
+            
+            <a href="MyHobbies.html" class="gallery-item">
+                <img src="assets\Icons\Biliards.png" alt="Billiard" >
+                <div class="overlay">
+                    <span class="overlay-text">BILLIARDS</span>
+                </div>
+            </a>
+
+            
+            <a href="MyHobbies.html" class="gallery-item">
+                <img src="assets\Icons\Weights.png" alt="Gym">
+                <div class="overlay">
+                    <span class="overlay-text">EXERCISES</span>
+                </div>
+            </a>
+            
+
+        </div>
+        <a href="MyHobbies.html" class="text-gray-500 hover:text-yellow-500 border-b pb-1 border-transparent hover:border-yellow-500 transition-colors items-center duration-500">LEARN MORE ABOUT MY HOBIES -></a>
+    </div>
+
+    <div class="GetInTouchContainer py-[5rem]" id="contact-section">
+        <h2 class="text-[#FFFBEB] text-[3rem] px-4 pt-4 mb-4">Get In Touch</h2>
+        <p class="text-[#FEF3C6] text-[1rem] ">Let's connect and collaborate!</p>
+        <div class="GITcardscontainer max-md:flex-col max-md:items-center flex flex-row pt-10 px-4 justify-center gap-10">
+            <div class="GITcards borderthin max-md:w-[80%]">
+                <img src="assets\Icons\Mail.png" class="borderthin p-4 w-4rem h-4rem" >
+                <p class="text-white text-[1.25rem] pt-4 pb-3">EMAIL</p>
+                <p class="text-[#FFB900] text-left text-[1rem] Inter">john.doe@example.com</p>
+            </div>
+
+            <div class="GITcards borderthin max-md:w-[80%]">
+                <img src="assets\Icons\LinkedIn.png" class="borderthin p-4 w-4rem h-4rem" >
+                <p class="text-white text-[1.25rem] pt-3">LINKEDIN</p>
+                <a href="https://www.linkedin.com/in/cavin-amadeus/" class="text-[#FFB900] text-left text-[1rem] Inter underline"><p class="break-words">https://www.linkedin.com/in/cavin-amadeus/</p></a>
+            </div>
+
+            <div class="GITcards borderthin max-md:w-[80%]">
+                <img src="assets\Icons\Instagram.png" class="borderthin p-4 w-4rem h-4rem" >
+                <p class="text-white text-[1.25rem] pt-4 pb-3   ">INSTAGRAM</p>
+                <a href="https://www.instagram.com/cavinamadeus?igsh=MTBtYjl0emtxODd4" class="text-[#FFB900] text-left text-[1rem] Inter underline"><p class="break-words">@cavinamadeus</p></a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container max-md:flex max-md:flex-col max-md:items-center">
+            <div class="footer-column brand-info max-md:flex max-md:flex-col max-md:items-center">
+                <div class="logo-placeholder max-md:flex max-md:flex-col max-md:items-center">
+                    <img src="assets\logo.png" alt="Logo">
+                </div>
+                <p max-md:text-center>Dedicated athlete and sports enthusiast.</p>
+                <p max-md:text-center>Pursuing excellence through focused learning.</p>
+            </div>
+
+            <div class="footer-column max-md:flex max-md:flex-col max-md:items-center">
+            <h3>Quick Links</h3>
+            <ul class="footer-links max-md:text-center">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="MyHobbies.html">My Hobbies</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+            </ul>
+            </div>
+
+            <div class="footer-column">
+            <h3 class="max-md:text-center">Connect</h3>
+            <div class="connect-info max-md:text-center">
+                <p>Email: <a href="mailto:madebyfloriene@gmail.com">madebyfloriene@gmail.com</a></p>
+                <p>Phone: +62 858-8544-2968</p>
+                <p>Location: Surabaya</p>
+            </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <hr class="footer-divider">
+            <p>&copy; 2026 CAVIN AMADEUS PROFILE. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

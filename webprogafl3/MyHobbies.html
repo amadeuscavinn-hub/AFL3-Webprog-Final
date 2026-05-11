@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Hobbies</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body class="Inter bg-[#121212]">
+     
+    <nav class="sticky top-0 z-50" id="navbar">
+        <div class="Navbar_devider">
+            <div class="Left_navbarpart">
+                <div class="flex flex-row items-center">
+                    <img src="assets\logo.png">
+                    <div class="flex flex-col ml-3 mb-2">
+                        <p class="text-md text-yellow-500"><b> Cavin Amadeus</b></p>
+                        <p class="text-xs text-gray-500">My Profile</p>
+                    </div>
+                </div>
+            </div>
+            <div class="Right_navbarpart mr-5 flex items-center">
+                <ul class="flex flex-row items-center gap-12 mt-3 ">
+                    <li><a href="index.html" class="max-md:hidden text-gray-500 hover:text-yellow-500 items-center duration-500"><span class="text-2xl">&#8962;</span> HOME</a></li>
+                    <li><a href="MyHobbies.html" class="max-md:hidden text-yellow-500 items-center border-b pb-1 border-yellow-500 transition-colors duration-500"> <span class="text-2xl">♠</span> MY HOBBIES</a></li>
+                    <li><a href="Gallery.html" class="max-md:hidden text-gray-500 hover:text-yellow-500 items-center duration-500"><span class="text-2xl">🖻</span> GALLERY</a></li>
+                    <li><button class="md:hidden text-white text-[2rem] " id="Hamburger">☰</button></li>
+                </ul>
+
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden absolute top-0 right-0 bg-[#18181b] text-left py-4 px-6 h-screen border-l border-stone-800">
+                <ul class="flex flex-col items-right gap-4">
+                    <li><button class="text-white text-[2rem] text-gray-500 hover:text-yellow-500" onclick="closeMobileMenu()" id="closeMenu">&#10799;</button></li>
+                    <li><a href="index.html" class="text-left text-gray-500 hover:text-yellow-500 items-right duration-500"><span class="text-2xl">&#8962;</span> HOME</a></li>
+                    <li><a href="MyHobbies.html" class="text-left text-yellow-500 border-b pb-1 border-yellow-500 items-right duration-500"><span class="text-2xl">♠</span> MY HOBBIES</a></li>
+                    <li><a href="Gallery.html" class="text-left text-gray-500 items-right transition-colors hover:text-yellow-500 duration-500"> <span class="text-2xl">🖻</span> GALLERY</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="h-screen px-[4rem] md:px-[10rem] pt-24 pb-16 bg-gradient-to-br from-[#000000] to-[#18181B] border-b-1 border-[#000000]">
+        <h1 class="text-white text-7xl md:text-9xl abhayalibre leading-tight">My</h1>
+        <h1 class="text-[#FFB900] text-7xl md:text-9xl font-bold abhayalibre mb-6">HOBBIES</h1>
+        
+        <p class="text-stone-400 italic max-w-xl text-lg border-l-2 border-[#FFB900] pl-4" id="typing-text2"></p>
+        <p class="text-stone-400 italic max-w-xl text-lg pl-4 pt-5 text-sm">- Albert Schwetizer</p>
+
+    </div>
+
+    <!-- Badminton -->
+    <div class=" px-[6rem] pb-24 py-[5rem]">
+        <div class="flex flex-col md:flex-row gap-10 items-start">
+            <div class="w-full md:w-1/2">
+                <img src="assets\Badminton.png" alt="Badminton Court" class="w-full h-auto object-cover border border-stone-800">
+            </div>
+            <div class="w-full md:w-1/2 pt-4">
+                <h2 class="text-[#FFFBEB] text-9xl abhayalibre mb-6 max-md:text-7xl max-md:text-center">Badminton</h2>
+                <p class="text-stone-400 leading-relaxed mb-4 text-[1.5rem] py-[1.5rem] Inter">
+                    The speed and agility required in badminton make it one of the most exciting sports I play. Every rally is a test of reflexes, strategy, and endurance.
+                </p>
+                <p class="text-stone-400 leading-relaxed mb-4 text-[1.25rem] Inter">
+                    What I love ost about badminton is because it is an activity that I can do with my friends and family and it has strengthened both our physical ability and our bonds
+            </div>
+        </div>
+
+        <div class="mt-16">
+            <h3 class="text-[#FFFBEB] text-7xl abhayalibre max-md:text-center">The Balance Between Speed and Strategy</h3>
+            <hr class="w-3/4 opacity-20 border-[#FFB900] mb-[2rem] max-md:w-full">
+            <p class="text-stone-400 leading-relaxed mb-4 text-[1.25rem] Inter pr-[7rem] max-md:pr-0">
+                Badminton is more than just a fast-paced sport it is a constant dialogue between reflex and calculation. Every rally demands immediate decision-making, whether to attack with a smash or control the tempo with a drop shot. The game trains not only physical agility but also mental sharpness.</p>
+            <p class="text-stone-400 leading-relaxed mb-4 text-[1.25rem] Inter pr-[7rem] max-md:pr-0">
+                What draws me to badminton is its rhythm. The rapid exchanges, the explosive footwork, and the precise timing create a flow state where focus becomes absolute. A single second of hesitation can change the outcome of a rally. That pressure sharpens discipline and awareness.
+            </p>
+            <p class="text-stone-400 leading-relaxed text-[1.25rem] Inter pr-[7rem] max-md:pr-0">
+                Beyond competition, badminton teaches adaptability. Each opponent has a different style  aggressive, defensive, unpredictable and adjusting to them becomes a strategic challenge. It reminds me that speed alone is not enough; control and anticipation matter just as much. For me, badminton represents controlled intensity a balance of power, precision, and composure.
+            </p>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-6 mt-[6rem]">
+            <div class="bg-[#18181b] p-8 border border-stone-800 w-full md:w-1/2">
+                <h4 class="text-[#FFB900] text-lg font-bold mb-4 flex items-center gap-2"><span class="text-xl">♥</span> What I love</h4>
+                <ul class="text-stone-400 space-y-2 list-disc list-inside">
+                    <li>The fast paced gameplaly</li>
+                    <li>mental focus</li>
+                    <li>Cardiovacular workout</li>
+                    <li>Quick Reflexes development</li>
+                </ul>
+            </div>
+            <div class="bg-[#18181b] p-8 border border-stone-800 w-full md:w-1/2">
+                <h4 class="text-[#FFB900] text-lg font-bold mb-4 flex items-center gap-2"><span class="text-xl">★</span> Why is it meaningful?</h4>
+                <ul class="text-stone-400 space-y-2 list-disc list-inside">
+                    <li>Healthy</li>
+                    <li>Building Experience</li>
+                    <li>Fun and relaxing</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Weightlifting -->
+    <div class="bg-[#0f0f0f] px-[6rem] pb-24 py-[6 rem]">
+        <div class=" px-6">
+            <div class="flex flex-col md:flex-row-reverse gap-10 items-start">
+                <div class="w-full md:w-1/2">
+                    <img src="assets/Weights.png" alt="Weightlifting" class="w-full h-auto object-cover border border-stone-800">
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h2 class="text-[#FFFBEB] text-8xl abhayalibre mb-6 max-md:text-center max-md:text-7xl">Weightlifting</h2>
+                    <p class="text-stone-400 leading-relaxed mb-4 text-[1.5rem] py-[1.5rem] Inter">
+                        Weightlifting is where I build my foundation. It's not just about physical strength, it's about mental discipline, consistency, and pushing past perceived limitations.
+                    </p>
+                    <p class="text-stone-400 leading-relaxed text-[1.25rem] Inter ">Every rep, every set is a commitment to becoming stronger. Working out is one commitment that I made to train my consistency and commitment.</p>
+                </div>
+            </div>
+
+            <div class="mt-16">
+                <h3 class="text-[#FFFBEB] text-7xl abhayalibre pt-[5rem] max-md:text-center max-md:pt-[2rem]">Discipline Built in Solitude</h3>
+                <hr class="w-1/2 opacity-20 border-[#FFB900] mb-[2rem] max-md:w-full">
+                <p class="text-stone-400 leading-relaxed mb-4 text-[1.25rem] Inter pr-[7rem] pr-[7rem] max-md:pr-0">
+                    Home weightlifting is different from training in a gym. There is no crowd, no music in the background, and no external pressure  only self-accountability. The motivation must come from within.                </p>
+                <p class="text-stone-400 leading-relaxed mb-4 text-[1.25rem] Inter pr-[7rem] max-md:pr-0">
+                    What makes training at home meaningful to me is the simplicity. With just dumbbells or bodyweight exercises, progress still happens. The focus shifts from aesthetics to consistency. There are no spectators only personal standards.                </p>
+                <p class="text-stone-400 leading-relaxed text-[1.25rem] Inter pr-[7rem] max-md:pr-0">
+                    Home workouts require structure. Without scheduled classes or a public environment, discipline becomes the foundation. Designing my own routine, tracking repetitions, and maintaining proper form builds responsibility and independence. Every completed set reflects commitment rather than convenience.
+                    There is also a quiet strength in training alone. The repetition of movements, the controlled breathing, and the steady progression cultivate mental resilience. Improvement becomes internal not measured by comparison, but by personal growth over time. For me, home weightlifting represents self-driven progress: structured, intentional, and consistent.                </p>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-6 mt-[6rem]">
+                <div class="bg-[#18181b] p-8 border border-stone-800 w-full md:w-1/2">
+                    <h4 class="text-[#FFB900] text-lg font-bold mb-4 flex items-center gap-2"><span class="text-xl">♥</span> What I love</h4>
+                    <ul class="text-stone-400 space-y-2 list-disc list-inside">
+                        <li>Measurable Progress</li>
+                        <li>Strength Building</li>
+                        <li>Mental Toughness</li>
+                        <li>Physical Transformation</li>
+                    </ul>
+                </div>
+                <div class="bg-[#18181b] p-8 border border-stone-800 w-full md:w-1/2">
+                    <h4 class="text-[#FFB900] text-lg font-bold mb-4 flex items-center gap-2"><span class="text-xl">★</span> What it taught me?</h4>
+                    <ul class="text-stone-400 space-y-2 list-disc list-inside">
+                        <li>Discipline and Consistency</li>
+                        <li>Healthy</li>
+                        <li>Increases Confidence</li>
+                        <li>Reaching Personal Goals</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Billiards -->
+    <div class=" px-[6rem] pb-24 py-[5rem]">
+        <div class="flex flex-col md:flex-row gap-10 items-start">
+            <div class="w-full md:w-1/2">
+                <img src="assets\BiliardsHorizontal.png" alt="Badminton Court" class="w-full h-auto object-cover border border-stone-800">
+            </div>
+            <div class="w-full md:w-1/2 pt-4">
+                <h2 class="text-[#FFFBEB] text-9xl abhayalibre max-md:text-center max-md:text-8xl">Billiards</h2>
+                <p class="text-stone-400 leading-relaxed mb-4 text-[1.5rem] py-[1rem] Inter">Billiards is the perfect balance to my more physically intense sports. It demands precision, patience, and strategic thinking in a more measured, calculated way.</p>
+                <p class="text-stone-400 leading-relaxed mb-4 text-[1.25rem] Inter">Every shot requires focus, precision and planning, skills that I is important to have in my endeavors. Playing billiards is also one of the special memories that I have with my friends and an activity that strengthen our relationship</p>
+            </div>
+        </div>
+
+        <div class="mt-16">
+            <h3 class="text-[#FFFBEB] text-7xl abhayalibre max-md:text-center">Precision in Stillness</h3>
+            <hr class="w-3/4 opacity-20 border-[#FFB900] mb-[2rem] max-md:w-full">
+            <p class="text-stone-400 leading-relaxed mb-4 text-[1.25rem] Inter pr-[7rem] max-md:pr-0">Unlike fast-moving sports, billiards is a game of patience. It is quiet, calculated, and deeply strategic. Every shot requires visualization, angles, force, spin, and positioning must be mentally simulated before execution. </p>           
+            <p class="text-stone-400 leading-relaxed mb-4 text-[1.25rem] Inter pr-[7rem] max-md:pr-0">What fascinates me about billiards is the discipline of restraint. It teaches control over impulse. Rushing a shot often leads to mistakes, while calm preparation leads to consistency. The smallest adjustment in cue angle or stroke strength can significantly change the outcome.</p>
+            <p class="text-stone-400 leading-relaxed text-[1.25rem] Inter pr-[7rem] max-md:pr-0">There is also a psychological element to the game. Reading the table feels like solving a geometric puzzle under pressure. Planning not only the current shot but also positioning for the next builds foresight and strategic thinking. Billiards, to me, is a lesson in composure, success comes from clarity, precision, and deliberate action.</p>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-6 mt-[6rem]">
+            <div class="bg-[#18181b] p-8 border border-stone-800 w-full md:w-1/2">
+                <h4 class="text-[#FFB900] text-lg font-bold mb-4 flex items-center gap-2"><span class="text-xl">♥</span> What I love</h4>
+                <ul class="text-stone-400 space-y-2 list-disc list-inside">
+                    <li>Precision and accuraccy</li>
+                    <li>Strategic Planning</li>
+                    <li>Mental Challange</li>
+                    <li>Fun</li>
+                </ul>
+            </div>
+            <div class="bg-[#18181b] p-8 border border-stone-800 w-full md:w-1/2">
+                <h4 class="text-[#FFB900] text-lg font-bold mb-4 flex items-center gap-2"><span class="text-xl">★</span> Why is it meaningful?</h4>
+                <ul class="text-stone-400 space-y-2 list-disc list-inside">
+                    <li>Teaches Focus and planning</li>
+                    <li>Stress Relief</li>
+                    <li>Strengthen Relationships</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container max-md:flex max-md:flex-col max-md:items-center">
+            <div class="footer-column brand-info max-md:flex max-md:flex-col max-md:items-center">
+                <div class="logo-placeholder max-md:flex max-md:flex-col max-md:items-center">
+                    <img src="assets\logo.png" alt="Logo">
+                </div>
+                <p max-md:text-center>Dedicated athlete and sports enthusiast.</p>
+                <p max-md:text-center>Pursuing excellence through focused learning.</p>
+            </div>
+
+            <div class="footer-column max-md:flex max-md:flex-col max-md:items-center">
+            <h3>Quick Links</h3>
+            <ul class="footer-links max-md:text-center">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="MyHobbies.html">My Hobbies</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+            </ul>
+            </div>
+
+            <div class="footer-column">
+            <h3 class="max-md:text-center">Connect</h3>
+            <div class="connect-info max-md:text-center">
+                <p>Email: <a href="mailto:madebyfloriene@gmail.com">madebyfloriene@gmail.com</a></p>
+                <p>Phone: +62 858-8544-2968</p>
+                <p>Location: Surabaya</p>
+            </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <hr class="footer-divider">
+            <p>&copy; 2026 CAVIN AMADEUS PROFILE. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,422 @@
+body{
+    background-color: rgb(35, 35, 35);
+}
+
+.Navbar_devider{
+    height: 5rem;
+    background-color: rgb(0, 0, 0);
+    border-bottom: 0.5px solid rgb(255, 153, 0,0.2);
+    display: flex;
+    flex-direction: row;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+    justify-content: space-between;
+}
+
+.hero_section{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 2rem;
+}
+
+.skillsandExpertise{
+    border-bottom: 0.5px solid rgb(255, 153, 0,0.2);
+    border-top: 0.5px solid rgb(255, 153, 0,0.2);
+    background: #0a0a0a;
+    text-align: center;
+}
+.aboutme{
+    background-color: #1B1819;
+}
+.borderthin{
+    border:0.01rem solid rgba(254, 63, 0, 0.114);
+}
+.abhayalibre{
+    font-family: 'Abhaya Libre', serif;
+}
+.Inter{
+    font-family: 'Inter', sans-serif;
+}
+.FeaturedProjectsContainer{
+        border-bottom: 0.5px solid rgb(255, 153, 0,0.2);
+        border-top: 0.5px solid rgb(255, 153, 0,0.2);
+        text-align: center;
+        padding-bottom: 4rem;
+}
+.ProjectContainer{
+    padding-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(2, 30rem);
+    gap:2rem;
+    place-content: center;
+}
+.projectcards{
+    text-align: center;
+    align-items: center;
+    width: 30rem;
+    height: 24rem;
+    background-color: #1B1819;
+    border:0.01rem solid rgb(254, 154, 0,0.3);
+}
+.ExperienceContainer{
+    background: #141414;
+    font-family: abhayalibre;
+    text-align: center;
+    padding-top: 1rem;
+    padding-bottom: 5rem;
+}
+.ExperienceFlex{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.smallbar{
+    color: #FFB900;
+    width: 12rem;
+    height: 1.8rem;
+    border:0.01rem solid rgb(254, 154, 0,0.3);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.ExperienceCard{
+    background-color: #1f1f1f;
+    display: flex;
+    width: 70%;
+    padding: 2rem;
+
+}
+.BeyondCodingContainer{
+    background: #313131;
+    font-family: abhayalibre;
+    text-align: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+
+    border-bottom: 0.5px solid rgb(255, 153, 0,0.2);
+    border-top: 0.5px solid rgb(255, 153, 0,0.2);
+}
+
+
+/* Gallery flex Layout */
+.gallery-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap:4rem;
+}
+
+/* Gallery Item Styling */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    display: block;
+    cursor: pointer;
+    width: 25rem;
+    height: 25rem;
+}
+
+.gallery-item img {
+    width: 100%;
+    object-fit: fit;
+    transition: transform 0.5s ease;
+}
+
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0; 
+    transition: opacity 0.4s ease;
+}
+
+.overlay-text {
+    color: #d4af37; 
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+    font-weight: bold;
+    border-bottom: 1px solid #d4af37;
+    padding-bottom: 5px;
+}
+
+
+
+.gallery-item:hover .overlay {
+    opacity: 1; 
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05); 
+}
+
+.GetInTouchContainer{
+    background: #111111;
+    font-family: abhayalibre;
+    text-align: center;
+    padding-top: 2rem;
+    padding-bottom: 7rem;
+
+    border-bottom: 0.5px solid rgb(255, 153, 0,0.2);
+    border-top: 0.5px solid rgb(255, 153, 0,0.2);
+}
+
+.GITcardscontainer{
+    padding-top: 3rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    margin: 2rem;
+}
+.GITcards{
+    width: 15rem;
+    height: 13rem;
+    background: #191919;
+    text-align: left;
+    align-items: left;
+    padding: 2rem;
+}
+
+
+
+
+
+
+
+/* Footers */
+.main-footer {
+  background-color: #000000;
+  color: #a0a0a0; /* Muted grey for body text */
+  padding: 60px 20px 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+}
+
+
+.logo-placeholder img {
+  width: 60px; 
+  height: auto;
+  margin-bottom: 20px;
+}
+
+
+.footer-column h3 {
+  color: #c5a059; /* The Gold color from the image */
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-transform: capitalize;
+}
+
+.main-footer {
+  background-color: #000000;
+  color: #a0a0a0;
+  padding: 60px 20px 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+}
+
+.logo-placeholder img {
+  width: 60px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.footer-column h3 {
+  color: #c5a059;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-transform: capitalize;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a, .connect-info a {
+  color: #a0a0a0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.footer-divider {
+  border: 0;
+  border-top: 1px solid #1a1a1a;
+  margin: 40px 0 20px;
+}
+
+.footer-bottom {
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  color: #666;
+  text-transform: uppercase;
+}
+
+
+
+/* @media (max-width: 1024px) {
+    .hero_section {
+        grid-template-columns: 1fr;
+        height: auto;
+        padding: 60px 20px;
+        text-align: center;
+        justify-items: center;
+    }
+    .hero_section div {
+        padding-left: 0;
+    }
+    .hero_section img {
+        width: 80%;
+        margin: 0 auto;
+        padding-left: 0;
+    }
+    .hero_section .flex-row {
+        justify-content: center;
+    }
+    .ProjectContainer {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .Navbar_devider {
+        height: auto;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .Right_navbarpart ul {
+        gap: 1.5rem;
+    }
+    .hero_section p.text-\[5rem\] {
+        font-size: 3rem;
+    }
+    .aboutme h2, .skillsandExpertise h2, .FeaturedProjectsContainer h2, .ExperienceContainer h2, .BeyondCodingContainer h2, .GetInTouchContainer h2 {
+        font-size: 2.5rem;
+    }
+    .aboutme pre {
+        margin: 0 1rem;
+        font-size: 1rem;
+    }
+    .cards_container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .cards {
+        width: 95% !important;
+    }
+    .projectcards {
+        width: 90%;
+        height: auto;
+        margin: 0 auto;
+    }
+    .ExperienceCard {
+        width: 95%;
+        flex-direction: column;
+        align-items: center;
+    }
+    .ExperienceCard .flex-row {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .smallbar {
+        width: 100%;
+    }
+    .gallery-container {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .gallery-item {
+        width: 90%;
+        height: auto;
+    }
+    .GITcardscontainer {
+        flex-direction: column;
+        align-items: center;
+    }
+    .GITcards {
+        width: 90%;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero_section p.text-\[5rem\] {
+        font-size: 2.2rem;
+    }
+    .hero_section p.text-\[1\.5rem\] {
+        font-size: 1.1rem;
+    }
+    .hero_section .flex-row {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .hero_section button {
+        width: 100%;
+        margin-right: 0;
+    }
+} */
+
+.nav-scrolled {
+    opacity: 0.9 ;
+    backdrop-filter: blur(10px);
+    
+    transition: all 0.6s ease;
+}

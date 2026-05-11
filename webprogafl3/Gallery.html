@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body class="Inter bg-[#18181b]">
+    
+    <nav class="sticky top-0 z-50" id="navbar ">
+        <div class="Navbar_devider">
+            <div class="Left_navbarpart">
+                <div class="flex flex-row items-center">
+                    <img src="assets\logo.png">
+                    <div class="flex flex-col ml-3 mb-2">
+                        <p class="text-md text-yellow-500"><b> Cavin Amadeus</b></p>
+                        <p class="text-xs text-gray-500">My Profile</p>
+                    </div>
+                </div>
+            </div>
+            <div class="Right_navbarpart mr-5 flex items-center">
+                <ul class="flex flex-row items-center gap-12 mt-3">
+                    <li class="max-md:hidden"><a href="index.html" class="text-gray-500 hover:text-yellow-500 items-center duration-500"><span class="text-2xl">&#8962;</span> HOME</a></li>
+                    <li class="max-md:hidden"><a href="MyHobbies.html" class="text-gray-500 hover:text-yellow-500 items-center duration-500"><span class="text-2xl">♠</span> MY HOBBIES</a></li>
+                    <li class="max-md:hidden"><a href="Gallery.html" class="text-yellow-500 items-center border-b pb-1 border-yellow-500 transition-colors duration-500"> <span class="text-2xl">🖻</span> GALLERY</a></li>
+                    <li class="md:hidden"><button class="text-white text-[2rem] " id="Hamburger">☰</button></li>
+                </ul>
+            </div>
+            <div id="mobileMenu" class="hidden md:hidden absolute top-0 right-0 bg-[#18181b] text-left py-4 px-6 h-screen border-l border-stone-800">
+                <ul class="flex flex-col items-right gap-4">
+                    <li><button class="text-white text-[2rem] text-gray-500 hover:text-yellow-500" onclick="closeMobileMenu()" id="closeMenu">&#10799;</button></li>
+                    <li><a href="index.html" class="text-left text-gray-500 hover:text-yellow-500 items-right duration-500"><span class="text-2xl">&#8962;</span> HOME</a></li>
+                    <li><a href="MyHobbies.html" class="text-left text-gray-500 hover:text-yellow-500 items-right duration-500"><span class="text-2xl">♠</span> MY HOBBIES</a></li>
+                    <li><a href="Gallery.html" class="text-left text-yellow-500 items-center border-b pb-1 border-yellow-500 transition-colors duration-500"> <span class="text-2xl">🖻</span> GALLERY</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <div class="text-center pt-24 pb-12 px-6">
+        <h1 class="text-[#FFFBEB] text-5xl md:text-6xl abhayalibre mb-6">Gallery</h1>
+        <p class="text-stone-400 text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed">
+            A collection of moments from my life sports, travel, lifestyle, and everything in between. Each image tells a story of passion, adventure, and personal growth.
+        </p>
+        <hr class="w-1/2 md:w-1/3 mx-auto opacity-20 border-[#FFB900] mt-12">
+    </div>
+
+    <div class="max-w-5xl mx-auto px-10 pb-32">
+        <div class="grid grid-cols-1 grid-cols-2 md:grid-cols-3 gap-6">
+            
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery1.png" alt="Gallery Image 1" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">UCIC Christmas Dinner 2025</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery2.png" alt="Gallery Image 2" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">ITASEFEST 6.0 UX Competition</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery3.png" alt="Gallery Image 3" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">Dean's Cup 2025 Valorant</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery4.png" alt="Gallery Image 4" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">Apple Foundation 2025</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery5.png" alt="Gallery Image 5" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">Oweek 2025 Starting Ceremony</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery6.png" alt="Gallery Image 6" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">Foundation Members</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery7.png" alt="Gallery Image 7" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">Koda 2025</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery8.png" alt="Gallery Image 8" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">High School Class 12-4</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery9.png" alt="Gallery Image 9" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">Graduation with Friends, 2025</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery10.png" alt="Gallery Image 10" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">Sapporo 101</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery11.png" alt="Gallery Image 11" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">Koda Pic 2</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item relative overflow-hidden group aspect-square border border-stone-800 cursor-pointer w-full">
+                <img src="assets\GalleryItems\Gallery12.png" alt="Gallery Image 12" class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/90 to-transparent flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <h3 class="text-white text-xl md:text-2xl tracking-[0.15em] font-bold abhayalibre p-5 uppercase">Badminton With Friends</h3>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container max-md:flex max-md:flex-col max-md:items-center">
+            <div class="footer-column brand-info max-md:flex max-md:flex-col max-md:items-center">
+                <div class="logo-placeholder max-md:flex max-md:flex-col max-md:items-center">
+                    <img src="assets\logo.png" alt="Logo">
+                </div>
+                <p max-md:text-center>Dedicated athlete and sports enthusiast.</p>
+                <p max-md:text-center>Pursuing excellence through focused learning.</p>
+            </div>
+
+            <div class="footer-column max-md:flex max-md:flex-col max-md:items-center">
+            <h3>Quick Links</h3>
+            <ul class="footer-links max-md:text-center">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="MyHobbies.html">My Hobbies</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+            </ul>
+            </div>
+
+            <div class="footer-column">
+            <h3 class="max-md:text-center">Connect</h3>
+            <div class="connect-info max-md:text-center">
+                <p>Email: <a href="mailto:madebyfloriene@gmail.com">madebyfloriene@gmail.com</a></p>
+                <p>Phone: +62 858-8544-2968</p>
+                <p>Location: Surabaya</p>
+            </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <hr class="footer-divider">
+            <p>&copy; 2026 CAVIN AMADEUS PROFILE. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <div id="imageModal" class="fixed inset-0 z-[100] hidden bg-black/90 flex items-center justify-center p-4 cursor-zoom-out">
+        <img id="modalImg" class="max-h-full max-w-full rounded-lg shadow-2xl" src="" alt="Full view">
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        const hamburger = document.getElementById("Hamburger");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        hamburger.addEventListener("click", () => {
+            mobileMenu.classList.remove("hidden");
+        });
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add("hidden");
+        }
+    </script>
+</body>
+</html>
